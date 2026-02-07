@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>For You 🌹</title>
+<style>
+body {
+  background: linear-gradient(#ff9a9e, #fad0c4);
+  height: 100vh;
+  margin: 0;
+  font-family: 'Comic Sans MS', cursive;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+button {
+  padding: 15px 25px;
+  font-size: 20px;
+  border-radius: 30px;
+  border: none;
+  background: #ff4d6d;
+  color: white;
+  cursor: pointer;
+}
+.hidden { display: none; }
+.heart {
+  font-size: 80px;
+  animation: beat 1s infinite;
+}
+@keyframes beat {
+  0% { transform: scale(1); }
+  50% { transform: scale(1.2); }
+  100% { transform: scale(1); }
+}
+</style>
+</head>
+
+<body>
+<div id="step1">
+  <h1>Hello sir jiii 😌</h1>
+  <button onclick="next1()">Click me 🌹</button>
+</div>
+
+<div id="step2" class="hidden">
+  <h1>🌹 A beautiful rose for my beautiful person 🌹</h1>
+  <button onclick="next2()">Next 💕</button>
+</div>
+
+<div id="step3" class="hidden">
+  <h2>Do you love me? 😳</h2>
+  <button onclick="wrong()">No</button>
+  <button onclick="wrong()">Maybe</button>
+  <button onclick="right()">Yes ❤️</button>
+</div>
+
+<div id="step4" class="hidden">
+  <h2>Don’t lie 😈 you love me 🔪</h2>
+  <button onclick="right()">Yes yes 😭❤️</button>
+</div>
+
+<div id="step5" class="hidden">
+  <div class="heart">❤️</div>
+  <h1>I love you 😘 I know you love me 💋</h1>
+  <button onclick="next3()">Press karo 💌</button>
+</div>
+
+<div id="step6" class="hidden">
+  <h2>💌</h2>
+  <p>
+  I love you so much 💖<br><br>
+  I don’t know where the future takes us,<br>
+  but my heart will always choose you.<br><br>
+  You are my peace, my home, my everything 🫂<br><br>
+  Happy Rose Day <b>Srivaaru</b> 🌹
+  </p>
+</div>
+
+<script>
+function next1(){
+  step1.style.display="none";
+  step2.style.display="block";
+}
+function next2(){
+  step2.style.display="none";
+  step3.style.display="block";
+}
+function wrong(){
+  step3.style.display="none";
+  step4.style.display="block";
+}
+function right(){
+  step3.style.display="none";
+  step4.style.display="none";
+  step5.style.display="block";
+}
+function next3(){
+  step5.style.display="none";
+  step6.style.display="block";
+}
+</script>
+</body>
+</html>
